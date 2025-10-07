@@ -24,14 +24,17 @@ public class QuestionService {
             System.out.println(q.getOpt2());
             System.out.println(q.getOpt3());
             System.out.println(q.getOpt4());
+            System.out.println("Plese enter your answer below");
             Scanner sc = new Scanner(System.in);
             selection[i] = sc.nextLine();
             i++;
 
         }
-
+        System.out.print("Selected Answers are :");
+        int qusetionNumber=1;
         for (String s : selection) {
-            System.out.println(s);
+
+            System.out.print("[" + qusetionNumber++ + "]=>" + s + " ");
         }
 
     }
@@ -46,6 +49,7 @@ public class QuestionService {
                 score++;
             }
         }
+        System.out.println("");
         System.out.println("Your score is : " + score);
     }
 }
